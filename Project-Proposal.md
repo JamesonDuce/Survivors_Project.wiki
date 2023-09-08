@@ -2,6 +2,7 @@
 # Overview
 Part: 1/3
 Creator of Part: Nicholas
+
 The goal of my group is to create a single-player person vs com game that functions as a “tower defense” experience. The leftmost side of the map will be the “tower” the player is to protect; if enough enemies reach it, the round is over and the player loses. The player will use a character that can walk around the map and gain new attacks through battle to run around and destroy all enemies that reach the left-side wall. Combat in the game will be live rather than turn-based, and differing characters and weapons will change how each playthrough feels. Other functions intended are as follows: additional maps, characters, multiple upgrades to the stats of the player character, a description of expected threats regarding maps, and a library that has books on the player character, enemy, and stage lore/details. This game is made as a passion project for those who love the video game genres “roguelike” and “survivor”.
 
 # Requirements
