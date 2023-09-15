@@ -11,3 +11,11 @@ Members that showed: Jameson, Peyton, Nicholas
 Topic(s): Team Presentation
 
 Length: 15-20 minutes
+
+
+9/15/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Dev Setup/ discussion of miscellaneous game features
+
+Length: 20 min 
