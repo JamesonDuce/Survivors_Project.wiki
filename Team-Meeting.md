@@ -19,3 +19,10 @@ Members that showed: Jameson, Peyton, Nicholas
 Topic(s): Dev Setup/ discussion of miscellaneous game features
 
 Length: 20 min 
+
+9/18/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): User stories
+
+Length: 20 min
