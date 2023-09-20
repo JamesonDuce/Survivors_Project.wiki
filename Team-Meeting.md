@@ -26,3 +26,10 @@ Members that showed: Jameson, Peyton, Nicholas
 Topic(s): User stories
 
 Length: 20 min
+
+9/20/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): User stories
+
+Length: 20 min
