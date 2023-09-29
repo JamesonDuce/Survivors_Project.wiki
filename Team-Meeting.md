@@ -33,3 +33,26 @@ Members that showed: Jameson, Peyton, Nicholas
 Topic(s): User stories
 
 Length: 20 min
+
+9/25/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): User stories
+
+Length: 20 min
+
+9/27/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): User stories/ Design documentation
+
+Length: 20 min
+
+9/29/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Design documentation
+
+Length:
+
+
