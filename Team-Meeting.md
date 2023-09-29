@@ -53,6 +53,6 @@ Members that showed: Jameson, Peyton, Nicholas
 
 Topic(s): Design documentation
 
-Length:
+Length: 2 hours
 
 
