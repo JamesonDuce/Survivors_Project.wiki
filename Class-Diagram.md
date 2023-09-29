@@ -1,1 +1,1 @@
-![](https://online.visual-paradigm.com/w/gmlcpgtl/diagrams/#diagram:proj=0&type=ClassDiagram&width=11&height=8.5&unit=inch)
+[ClassDiagram.pdf.pdf](https://github.com/JamesonDuce/Survivors_Project/files/12772248/ClassDiagram.pdf.pdf)
