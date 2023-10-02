@@ -1,1 +1,1 @@
-![](https://github.com/JamesonDuce/Survivors_Project/blob/main/ClassDiagram.pdf.pdf)
+![](https://github.com/JamesonDuce/Survivors_Project/blob/main/ClassDiagram.jpg)
