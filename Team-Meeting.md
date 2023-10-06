@@ -55,4 +55,27 @@ Topic(s): Design documentation
 
 Length: 2 hours
 
+10/2/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Design Documentation
+
+Length: 20 min
+
+10/4/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Design documentation
+
+Length: 20 min
+
+10/6/2023
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Design documentation
+
+Length: 2 hours
+
+
+
 
