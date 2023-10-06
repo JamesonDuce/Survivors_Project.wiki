@@ -1,0 +1,1 @@
+![](https://github.com/JamesonDuce/Survivors_Project/blob/main/ComponentDiagram.jpg)
