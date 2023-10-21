@@ -77,5 +77,22 @@ Topic(s): Design documentation
 Length: 1 hour 15 min
 
 
+10/16/2023
+
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Finalize code plan
+
+Length: 30 min
+
+10/20/2023
+
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Week 2 check In code
+
+Length: 30 min
+
+
 
 
