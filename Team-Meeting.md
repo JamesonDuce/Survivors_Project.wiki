@@ -93,6 +93,31 @@ Topic(s): Week 2 check In code
 
 Length: 30 min
 
+ 10/23/2023 
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Progress check and planning
+ 
+time: 1 hour
+
+10/25/2023 
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Progress check and planning
+ 
+time: 1 hour
+
+10/27/2023 
+Members that showed: Jameson, Peyton, Nicholas
+
+Topic(s): Progress check and planning
+ 
+time: 20 min
 
 
+10/30/2023 
+Members that showed: Jameson, Peyton, Nicholas
 
+Topic(s): Powerpoint
+ 
+time: 1 hour
